@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Resume Screening</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📄 AI Resume Screening System</h1>
+
+<div class="container">
+  <textarea id="resumeInput" placeholder="Paste Resume Text Here..."></textarea>
+
+  <h3>Required Skills (comma separated)</h3>
+  <input type="text" id="skillsInput" placeholder="e.g. JavaScript, Python, AI">
+
+  <button onclick="analyzeResume()">Analyze Resume</button>
+</div>
+
+<div class="results">
+  <h2>Results</h2>
+  <p><strong>Score:</strong> <span id="score">0</span></p>
+  <p><strong>Matched Skills:</strong> <span id="matchedSkills"></span></p>
+  <p><strong>Ranking:</strong> <span id="ranking"></span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
